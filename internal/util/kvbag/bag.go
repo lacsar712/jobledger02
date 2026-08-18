@@ -9,6 +9,9 @@ func New() *Bag {
 }
 
 func (b *Bag) Set(k, v string) {
+	if b.m == nil {
+		b.m = make(map[string]string)
+	}
 	b.m[k] = v
 }
 
